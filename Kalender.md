@@ -4,7 +4,14 @@ Kalender wird über Plugin "**icscalendar**" dargestellt. Dieses Plugin holt sic
 
 Dokumentation der möglichen Einstellungen sind hier:
 
-https://icscalendar.com/shortcode-overview/
 
+  --- | URL
+-------- | -------- 
+Übersicht | https://icscalendar.com/shortcode-overview/
+mögliche Parameter | https://icscalendar.com/icsdocs/
+Generator | https://icscalendar.com/shortcode-builder/
+
+
+Beispiel:
 
 [ics_calendar url="Url-eintragen"]
