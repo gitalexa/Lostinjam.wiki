@@ -12,6 +12,8 @@ mögliche Parameter | https://icscalendar.com/icsdocs/
 Generator | https://icscalendar.com/shortcode-builder/
 
 
-Beispiel:
+## Beispiele:
 
-[ics_calendar url="Url-eintragen"]
+- [ics_calendar url="Url-eintragen"]
+- [ics_calendar url="https://ics.teamup.com/feed/kstxoazmgs7sdjmxni/11973941.ics" view="week" ajax="true" color="#008000" columnlabels="short" nomobile="true"]
+
